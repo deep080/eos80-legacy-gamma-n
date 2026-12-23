@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eos80-legacy-gamma-n"
+version = "1.0.0"
+description = "Pure-Python implementation of the TEOS-10 EOS-80 legacy gamma_n neutral density"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.20"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Oceanography",
+]
+
+[project.optional-dependencies]
+teos10 = ["gsw>=3.6"]
+
+[tool.setuptools]
+packages = ["eos80_legacy_gamma_n"]
+
+[tool.setuptools.package-data]
+eos80_legacy_gamma_n = ["*.npz"]
